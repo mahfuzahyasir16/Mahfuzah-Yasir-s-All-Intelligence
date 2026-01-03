@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahfuzah Yasir's All Intelligence</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to right, #ffe6f0, #e0ffff);
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        text-align: center;
+        padding: 35px;
+        background: linear-gradient(90deg, #ff5f6d, #ffc371);
+        color: white;
+        font-size: 2.4em;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    .container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+    .intelligence {
+        border-radius: 20px;
+        padding: 25px;
+        color: white;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.1em;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        transition: transform 0.3s, box-shadow 0.3s;
+        animation: glow 2s infinite alternate;
+    }
+    .intelligence:hover {
+        transform: translateY(-5px);
+    }
+    .description {
+        display: none;
+        margin-top: 15px;
+        font-size: 0.95em;
+        line-height: 1.5;
+        text-shadow: 0 0 1px rgba(0,0,0,0.1);
+    }
+
+    /* Bright Colors with Glow for all */
+    .linguistic { background: #ff4d4d; }
+    .logical { background: #4d79ff; }
+    .musical { background: #ff66cc; }
+    .bodily { background: #33cc33; }
+    .spatial { background: #ff9933; }
+    .interpersonal { background: #9933ff; }
+    .intrapersonal { background: #00cccc; }
+    .naturalistic { background: #33cc66; }
+    .existential { background: #ff3300; }
+    .animal { background: #ff00ff; font-size: 1.2em; }
+
+    /* Glow Animation for all */
+    @keyframes glow {
+        0% { box-shadow: 0 0 20px rgba(255,255,255,0.3), 0 0 40px rgba(255,255,255,0.1); }
+        50% { box-shadow: 0 0 30px rgba(255,255,255,0.5), 0 0 60px rgba(255,255,255,0.3); }
+        100% { box-shadow: 0 0 40px rgba(255,255,255,0.7), 0 0 80px rgba(255,255,255,0.5); }
+    }
+</style>
+</head>
+<body>
+
+<header>Mahfuzah Yasir's All Intelligence</header>
+
+<div class="container">
+    <div class="intelligence linguistic">
+        <div class="title">1. Linguistic Intelligence</div>
+        <div class="description">Ability to use words and language effectively, both in writing and speaking.</div>
+    </div>
+
+    <div class="intelligence logical">
+        <div class="title">2. Logical-Mathematical Intelligence</div>
+        <div class="description">Ability to think logically, solve mathematical problems, and analyze situations.</div>
+    </div>
+
+    <div class="intelligence musical">
+        <div class="title">3. Musical Intelligence</div>
+        <div class="description">Ability to recognize, create, and reproduce music and rhythm.</div>
+    </div>
+
+    <div class="intelligence bodily">
+        <div class="title">4. Bodily-Kinesthetic Intelligence</div>
+        <div class="description">Ability to control body movements and handle objects skillfully.</div>
+    </div>
+
+    <div class="intelligence spatial">
+        <div class="title">5. Spatial Intelligence</div>
+        <div class="description">Ability to visualize and manipulate objects in space effectively.</div>
+    </div>
+
+    <div class="intelligence interpersonal">
+        <div class="title">6. Interpersonal Intelligence</div>
+        <div class="description">Ability to understand and interact effectively with others.</div>
+    </div>
+
+    <div class="intelligence intrapersonal">
+        <div class="title">7. Intrapersonal Intelligence</div>
+        <div class="description">Ability to understand yourself, your emotions, and motivations.</div>
+    </div>
+
+    <div class="intelligence naturalistic">
+        <div class="title">8. Naturalistic Intelligence</div>
+        <div class="description">Ability to recognize and classify plants, animals, and natural environments.</div>
+    </div>
+
+    <div class="intelligence existential">
+        <div class="title">9. Existential Intelligence</div>
+        <div class="description">Ability to think deeply about life, death, and existence.</div>
+    </div>
+
+    <div class="intelligence animal">
+        <div class="title">10. Mahfuzah Yasir's Animal/Pet Intelligence</div>
+        <div class="description">Ability to understand and communicate with animals, recognize their behavior patterns, and respond empathetically to their needs and emotions.</div>
+    </div>
+</div>
+
+<script>
+    const items = document.querySelectorAll('.intelligence');
+    items.forEach(item => {
+        item.addEventListener('click', () => {
+            const desc = item.querySelector('.description');
+            const isVisible = desc.style.display === 'block';
+            document.querySelectorAll('.description').forEach(d => d.style.display = 'none');
+            desc.style.display = isVisible ? 'none' : 'block';
+        });
+    });
+</script>
+
+</body>
+</html>
